@@ -1,4 +1,4 @@
-%% ETUDE ET SIMULATION DE L'ASCENSEUR - VERSION CORRIGEE
+%% PARAMETRES DE SIMULATION SIMULINK 
 clear; close all; clc;
 % Supprime les anciens points d'arret qui peuvent interrompre l'execution.
 dbclear all;
